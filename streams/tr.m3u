@@ -572,3 +572,5 @@ https://embedlp.becdn.net/womantv.m3u8
 https://stream.yol.tv:9443/medialive/yol.m3u8
 #EXTINF:-1 tvg-id="ZarokTV.tr@SD",Zarok TV (720p)
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 group-title="Music" tvg-logo="https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png",Radyo Gunes 94.8 FM
+https://hls.radyogunes.com/live-video/visual.m3u8
